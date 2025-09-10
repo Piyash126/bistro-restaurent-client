@@ -1,0 +1,17 @@
+const Secret = () => {
+  return (
+    <div>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+      <h3>Secret</h3>
+    </div>
+  );
+};
+
+export default Secret;
